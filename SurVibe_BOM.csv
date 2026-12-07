@@ -1,0 +1,14 @@
+Item,Part,Qty,Approx Price (USD),Link,Notes
+1,ESP32-S3-WROOM-1-N16R8 (WiFi + BLE brain),1,6.76,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642,Soldered on the custom PCB
+2,4.3in 800x480 IPS RGB TFT (ER-TFT043A1-7) + capacitive touch option,1,~20 (panel ~13 + touch),https://buydisplay.com/4-3-800x480-ips-tft-lcd-module-all-viewing-optl-touchscreen-display,Choose the capacitive touch panel option; 40-pin 0.5mm FPC
+3,LiPo battery 3.7V 2000mAh (60x36x7mm),1,~15,https://www.adafruit.com/product/2011,JST-PH lead
+4,MCP73831T-2ATI/OT LiPo charger IC,1,0.76,https://www.digikey.com/en/products/detail/microchip-technology/MCP73831T-2ATI-OT/1979803,Charges from USB-C
+5,USB-C receptacle (GCT USB4105-GF-A),1,~1,https://www.digikey.com/en/products/result?keywords=USB4105-GF-A,Charging + flashing firmware
+6,3.3V regulator AP2112K-3.3,1,~0.5,https://www.digikey.com/en/products/result?keywords=AP2112K-3.3TRG1,Powers ESP32 + display logic
+7,Backlight boost driver MP3302DJ,1,~1.5,https://www.digikey.com/en/products/result?keywords=MP3302DJ-LF-Z,Same chip Waveshare uses for 4.3in panels
+8,40-pin 0.5mm FPC connector (bottom contact),1,~1,https://www.digikey.com/en/products/result?keywords=FH12-40S-0.5SH,For the display ribbon
+9,Tactile switch Omron B3U-1000P (Approve / Reject keys),2,~0.6 each,https://www.digikey.com/en/products/result?keywords=B3U-1000P,Under the two round keys
+10,Green LED 0603 (Approve ring glow),1,~0.3,https://www.digikey.com/en/products/result?keywords=LTST-C191KGKT,Lights the ring around Approve
+11,Custom PCB fabrication + assembly,1,~45,https://www.pcbway.com/,Upload KiCad gerbers + BOM + CPL; PCBWay sources the small parts
+12,White SLA resin enclosure (UTR 8360 standard white),1,~25,https://www.pcbway.com/rapid-prototyping/3d-printing/plastic/resin/,Upload the STEP/STL of the case
+13,Prototype board: Waveshare ESP32-S3-Touch-LCD-4.3 (optional),1,27.99-32.99,https://www.waveshare.com/esp32-s3-touch-lcd-4.3.htm,Write the firmware on this while your PCB is being made
