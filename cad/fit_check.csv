@@ -1,0 +1,18 @@
+Part,Its size (mm),Space it goes in (mm),Smallest gap in the 3D model (mm),How we know its size
+Cover glass,66.80 x 114.40,67.30 x 114.90 pocket,0.25 each side (0.05 left if every tolerance goes the wrong way),Waveshare drawing +/-0.1
+Board standoffs x4,"M2.5, 5.5 wide, tops 11.15 behind the glass",Tabs on the frame at 11.15,0.00 (they are meant to touch; this is what the screws clamp),Waveshare STEP
+Screws x4,M2.5 x 5,"3.0 holes, 3.5 of the 4.0 thread used",0.18,Seller listing
+USB-C sockets,"8.6 left and right of center, 8.32 deep",12.6 x 6.9 openings (fits plugs up to 12.35 x 6.5),0.30,Waveshare STEP
+Screen ribbon socket,Reaches 10.30 deep,Plate starts at 10.70,0.40,Waveshare STEP
+Clock-battery socket,Reaches 10.29 deep,Plate starts at 10.70,0.41,Waveshare STEP
+Power coil,Reaches 9.96 deep,Plate starts at 10.70,0.74,Waveshare STEP
+40-pin header,6.6 x 51.3 and reaches 12.35 deep,Slot in the plate 9.3 x 62.2,0.63,Waveshare STEP
+Processor module,17.4 x 21.4 and reaches 9.67 deep,Plate starts at 10.70,1.03,Waveshare STEP
+Speaker socket,Reaches 11.50 deep,Window in the plate,1.16,Waveshare STEP
+Battery socket,Reaches 11.05 deep,Window in the plate,2.05,Waveshare STEP
+Power key to the board's POWER switch,3.2 x 8.8 key,3.7 x 9.3 hole,0.20 around and 0.25 before it presses,Waveshare STEP
+Battery,50 x 40 x 5.0,52.1 x 46 x 5.45 bay on solid aluminum,0.50 above it for swelling,Seller listing: measure when it arrives
+Speaker,about 25 x 25 x 4.5,42 x 27 x 5.4 bay,0.85,ESTIMATE from a photo: measure when it arrives
+Camera,8.5 x 8.5 x about 5,8.0 lens hole in the back,0.81,ESTIMATE from photos: measure when it arrives
+Orange back,65.70 x 113.30 x 1.2,66.20 x 113.80 recess,0.25 each side,Our design
+Whole device,69.3 x 116.9 x 18.4,,,Our design

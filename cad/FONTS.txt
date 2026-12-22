@@ -1,0 +1,2 @@
+BagelFatOne-Regular.ttf and LiberationSans-Bold.ttf are open fonts under the SIL Open Font License 1.1 (https://openfontlicense.org).
+The board model inside SurVibe_v2_full_assembly.step comes from Waveshare's download for the ESP32-P4-WIFI6-Touch-LCD-4.3.

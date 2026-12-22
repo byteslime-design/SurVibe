@@ -1,0 +1,14 @@
+menu "SurVibe"
+    config SURVIBE_WIFI_SSID
+        string "Wi-Fi name"
+        default ""
+    config SURVIBE_WIFI_PASS
+        string "Wi-Fi password"
+        default ""
+    config SURVIBE_BRIDGE_URL
+        string "Bridge address (the computer running survibe_bridge.py)"
+        default "http://192.168.1.50:8787"
+    config SURVIBE_BRIDGE_TOKEN
+        string "Bridge token (printed when survibe_bridge.py starts)"
+        default ""
+endmenu
