@@ -2,11 +2,25 @@
 
 The Design uses Waveshare's ESP32-P4-WIFI6-Touch-LCD-4.3-C Display+Board and a 1500 mah battery. Waveshare's board comes with Wi-Fi 6 and Bluetooth built in making it ideal for my project which is SurVibe, a AI Agentic controller that can control your running agents and their tasks. The Custom part is mainly the casing, I learned that Apple's macbooks are "Unibody", aka it means it's one aluminum metal slab that is scraped of for a single piece of aluminum, which I also incorporated in my design, for best durability and aesthetics. The part I am most proud of the the device itself, this is the first time I have ever made anything like this- and I can't wait for it to be in my hands!
 
+## Pictures
+
+Front, with the "SurVibe" engraving and power key on the side:
+
+![Front in FreeCAD](images/cad_front.png)
+
+Back, with the camera hole:
+
+![Back in FreeCAD](images/cad_back.png)
+
+Inside, with the orange back off:
+
+![Inside in FreeCAD](images/cad_inside.png)
+
 ## Wiring
 
 No soldering. Everything plugs into the board.
 
-[Wiring diagram](images/wiring.png)
+![Wiring diagram](images/wiring.png)
 
 ## CAD files
 
