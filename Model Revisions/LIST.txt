@@ -1,0 +1,17 @@
+01 Rev A    desk version, round keys, kickstand
+02 Rev B    no kickstand, check and x keys
+03 Rev C    half-back kickstand
+04 Rev D    moved to the Waveshare P4 board
+05 Rev E    portrait screen, three keys
+06 Rev F    three big keys across the bottom
+07 Clamshell 1
+08 Clamshell 2, bigger keys
+09 Handheld, 19.2 mm thick
+10 Thin handheld, first try
+11 Rev T    11.5 mm thin handheld
+12 Rev X    three layouts for a custom board
+13 Rev X1   custom mainboard (KiCad files inside)
+14 Soft-touch printed shell
+15 v2       aluminum frame, first version with rounded edges
+16 v2       wider metal border
+Final design: in the cad folder of SurVibe_GitHub

@@ -1,0 +1,41 @@
+Qty,Refs,Value,Part,Footprint,Buy
+1,U1,ESP32-P4-Module-U,Waveshare ESP32-P4-Module-32MB-U,ESP32-P4-Module,https://www.waveshare.com/esp32-p4-module.htm
+14,R1 R2 R3 R4 R5 R8 R12 R13 R14 R20 R21 R22 R23 R24,10k,10k 0603,R_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=10k%200603
+4,C1 C4 C18 C19,1uF,1uF 0603,C_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=1uF%200603
+3,C2 C9 C10,22uF,22uF 0805,C_0805_2012Metric,https://www.digikey.com/en/products/result?keywords=22uF%200805
+4,C3 C7 C15 C17,100nF,100nF 0603,C_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=100nF%200603
+1,J1,USB-C,GCT USB4105-GF-A,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,https://www.digikey.com/en/products/result?keywords=USB4105-GF-A
+2,R6 R7,5.1k,5.1k 0603,R_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=5.1k%200603
+1,U2,USBLC6-2SC6,ST USBLC6-2SC6,SOT-23-6,https://www.digikey.com/en/products/result?keywords=USBLC6-2SC6
+1,U3,BQ24074RGTR,TI BQ24074RGTR,VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm,https://www.digikey.com/en/products/result?keywords=BQ24074RGTR
+1,R9,1.8k,1.8k 0603,R_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=1.8k%200603
+1,R10,1.18k,1.18k 0603,R_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=1.18k%200603
+1,R11,46.4k,46.4k 0603,R_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=46.4k%200603
+4,C5 C8 C13 C16,10uF,10uF 0805,C_0805_2012Metric,https://www.digikey.com/en/products/result?keywords=10uF%200805
+3,C6 C12 C14,4.7uF,4.7uF 0805,C_0805_2012Metric,https://www.digikey.com/en/products/result?keywords=4.7uF%200805
+1,J2,BATTERY,405060 LiPo pads,PinHeader_1x02_P1.27mm_Vertical,https://www.digikey.com/en/products/result?keywords=405060%20LiPo%20pads
+1,U4,MAX17048G+T10,ADI MAX17048G+T10,DFN-8-1EP_2x2mm_P0.5mm_EP0.7x1.3mm,https://www.digikey.com/en/products/result?keywords=MAX17048G%2BT10
+1,U5,TPS63001DRCR,TI TPS63001DRCR,Texas_DRC0010J_ThermalVias,https://www.digikey.com/en/products/result?keywords=TPS63001DRCR
+1,L1,1.5uH,2.5x2.0x1.2 mm 1.5 uH >2 A,L_Changjiang_FNR252012S,https://www.digikey.com/en/products/result?keywords=1.5uH%20Changjiang
+1,U6,TPS61040DBVR,TI TPS61040DBVR,SOT-23-5,https://www.digikey.com/en/products/result?keywords=TPS61040DBVR
+1,L2,10uH,2.5x2.0 mm 10 uH,L_Changjiang_FNR252012S,https://www.digikey.com/en/products/result?keywords=10uH%20Changjiang
+1,D1,MBR0530,ON MBR0530T1G,D_SOD-123,https://www.digikey.com/en/products/result?keywords=MBR0530T1G
+1,C11,1uF 25V,1uF 25V 0603,C_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=1uF%2025V%200603
+1,R15,30.9,30.9 0603,R_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=30.9%200603
+1,J3,LCD,Hirose FH12-20S-0.5SH,Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal,https://www.digikey.com/en/products/result?keywords=FH12-20S-0.5SH(55)
+1,J4,TOUCH,Hirose FH12-8S-0.5SH,Hirose_FH12-8S-0.5SH_1x08-1MP_P0.50mm_Horizontal,https://www.digikey.com/en/products/result?keywords=FH12-8S-0.5SH(55)
+1,J5,CAMERA,TE 1-84953-5 (Raspberry Pi camera pinout),TE_1-84953-5_1x15-1MP_P1.0mm_Horizontal,https://www.digikey.com/en/products/result?keywords=1-84953-5
+4,R16 R17 R18 R19,2.2k,2.2k 0603,R_0603_1608Metric,https://www.digikey.com/en/products/result?keywords=2.2k%200603
+1,J6,microSD,Molex 104031-0811,microSD_HC_Molex_104031-0811,https://www.digikey.com/en/products/result?keywords=1040310811
+1,U7,ICS-43434,TDK InvenSense ICS-43434,InvenSense_ICS-43434-6_3.5x2.65mm,https://www.digikey.com/en/products/result?keywords=ICS-43434
+1,U8,MAX98357AETE+T,ADI MAX98357AETE+T,TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,https://www.digikey.com/en/products/result?keywords=MAX98357AETE%2BT
+1,J7,SPEAKER,Same Sky CMS-151125-18SP-X8 (15x11x2.5),PinHeader_1x02_P1.27mm_Vertical,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/CMS-151125-18SP-X8/18742619
+1,U9,DRV2605LDGSR,TI DRV2605LDGSR,VSSOP-10_3x3mm_P0.5mm,https://www.digikey.com/en/products/result?keywords=DRV2605LDGSR
+1,J8,LRA,8 mm LRA (2.5 mm tall),PinHeader_1x02_P1.27mm_Vertical,https://www.digikey.com/en/products/result?keywords=8%20mm%20LRA%20%282.5%20mm%20tall%29
+1,SW1,POWER,Panasonic EVQ-P7A01P,SW_SPST_EVQP7A,https://www.digikey.com/en/products/result?keywords=EVQ-P7A01P
+1,-,4.3in MIPI touch panel,"Focus LCDs E43RB1-FW405-C (62.5x105.55x4.2, ILI9806E + GT911)",-,https://www.digikey.com/en/products/detail/focus-lcds/E43RB1-FW405-C/16602008
+1,-,Camera,"Waveshare RPi FPC Camera (OV5647, long FPC, 15-pin 1.0 mm)",-,https://www.waveshare.com/product/raspberry-pi/cameras/5m-pixels/rpi-fpc-camera.htm
+1,-,Wi-Fi antenna,"Molex 146153-0100 flex antenna, 100 mm U.FL cable",-,https://www.digikey.com/en/products/result?keywords=1461530100
+1,-,LRA motor,8 mm coin LRA, 2.5 mm tall or less,-,https://www.digikey.com/en/products/result?keywords=LRA%208mm%20vybronics
+1,-,Battery,"LiPo 3.7 V ~1000 mAh, 4.0 x 50 x 50 mm (405050), JST-PH (cut + solder)",-,https://www.amazon.com/s?k=405050+lipo+3.7v+1000mah
+1,-,PCB + assembly,"SurVibe Mainboard, 4-layer 0.8 mm, 61 x 40 mm",-,https://jlcpcb.com
